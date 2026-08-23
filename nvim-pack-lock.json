@@ -13,6 +13,10 @@
       "rev": "619363c30309d29ffa631e67c8183f2a72caa373",
       "src": "https://github.com/stevearc/conform.nvim"
     },
+    "dang.nvim": {
+      "rev": "a65213d599cd7646206c3d2e52797d5f4329db04",
+      "src": "https://github.com/vito/dang.nvim"
+    },
     "fff.nvim": {
       "rev": "44a5b259570730a4236ecbf06673d43ef7b2263e",
       "src": "https://github.com/dmtrKovalenko/fff.nvim"
