@@ -6,12 +6,6 @@ const TreeSitterPackage = struct {
 };
 
 const TS_PKGS = [_]TreeSitterPackage{
-    .{ .name = "elixir" },
-    .{ .name = "iex" },
-    .{ .name = "javascript" },
-    .{ .name = "typescript" },
-    .{ .name = "heex" },
-    .{ .name = "yaml" },
     .{ .name = "dang", .location = "treesitter" },
 };
 
