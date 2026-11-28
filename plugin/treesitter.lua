@@ -15,6 +15,7 @@ require("nvim-treesitter").install({
   "vimdoc",
   "yaml",
   "zig",
+  "v",
 })
 
 -- Parsers whose name differs from the filetype Neovim detects.
@@ -34,6 +35,7 @@ local filetypes = {
   "rust",
   "typescript",
   "typescriptreact",
+  "v",
   "vim",
   "yaml",
   "zig",
